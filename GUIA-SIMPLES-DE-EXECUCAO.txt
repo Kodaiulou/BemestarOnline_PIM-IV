@@ -1,29 +1,6 @@
 ==========================================================================
             BEM ESTAR ONLINE - GUIA SIMPLES PARA RODAR O PROJETO
 ==========================================================================
-
-Pense no sistema como uma farmácia de verdade:
-
-  DESPENSA ......... o BANCO DE DADOS (onde ficam produtos, clientes, pedidos)
-  BALCÃO/COZINHA ... a API (o "cérebro": confere estoque, preço, senha...)
-  VITRINE .......... o SITE (o que o cliente vê no navegador)
-  CAIXA ............ o PAINEL DA FARMÁCIA (área dos funcionários, dentro do site)
-  APLICATIVO ....... o mesmo app tem dois modos:
-                       - CLIENTE: compra e vê o entregador no mapa
-                       - ENTREGADOR (o motoboy): pega o pedido, manda a
-                         localização e é avisado se precisa conferir receita
-
-A vitrine e o app só funcionam de verdade se o balcão (API) estiver aberto.
-Por isso, SEMPRE ligue a API primeiro.
-
-Existem DOIS jeitos de rodar:
-
-  MODO FÁCIL ...... só precisa do .NET. O banco fica "na memória" (os dados
-                    somem quando você fecha). Ótimo para testar e apresentar.
-  MODO COMPLETO ... usa o Docker com MySQL de verdade (triggers e procedures
-                    funcionando dentro do banco). Use para mostrar a Etapa 7.
-
-
 --------------------------------------------------------------------------
 PASSO 0 - O QUE PRECISA ESTAR INSTALADO (só uma vez)
 --------------------------------------------------------------------------
